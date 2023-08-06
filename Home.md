@@ -1,0 +1,1 @@
+Welcome to the wii-oserror wiki! Choose a page from the right side of the screen to view it.
